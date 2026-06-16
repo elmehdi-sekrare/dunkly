@@ -1,0 +1,12 @@
+{
+  "name": "dunkly",
+  "version": "1.0.0",
+  "private": true,
+  "description": "dunkly by El Mehdi: chocolate donut shop website",
+  "author": "El Mehdi Sekrare",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs 5361 dist"
+  }
+}

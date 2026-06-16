@@ -1,0 +1,12 @@
+# Cloudflare Workers (static assets only, no Worker script). `npx wrangler deploy` runs the build first
+# ([build] below), then uploads dist/. dist/_headers (written by scripts/build.mjs) sets the response headers.
+name = "dunkly"
+compatibility_date = "2026-05-01"
+
+[build]
+command = "node scripts/build.mjs"
+
+[assets]
+directory = "./dist"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
